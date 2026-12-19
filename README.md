@@ -9,6 +9,8 @@ To get the intended behavior, **you must run your audio host at the same sample 
 
 For amp-only models (the most typical), **you will need to run an impulse reponse after this plugin** to model the cabinet.
 
+If you are interested in highly optimized NAM *training*, you might want to check out [nam-cpu-trainer](https://github.com/mikeoliphant/nam-cpu-trainer). 
+
 ## Usage
 
 Your DAW should expose the following input controls:
