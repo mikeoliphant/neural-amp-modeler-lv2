@@ -9,7 +9,7 @@ env:
 jobs:
   create_release:
     name: Create release
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       upload_url: ${{steps.create_release.outputs.upload_url}}
     steps:
@@ -34,7 +34,7 @@ jobs:
     strategy:
       matrix:
         native_arch: [ON, OFF]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     env:
       ARCHIVE_NAME: neural_amp_modeler_lv2_linux_x64${{ matrix.native_arch == 'ON' && 'v3' || '' }}.tgz
     steps:
@@ -76,7 +76,7 @@ jobs:
     strategy:
       matrix:
         native_arch: [rpi4, rpi5]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     container: 
       image: ghcr.io/tttapa/docker-arm-cross-toolchain:aarch64-rpi3-linux-gnu-gcc16
     env:
